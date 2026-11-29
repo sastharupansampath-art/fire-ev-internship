@@ -1,0 +1,5 @@
+* SKY130 inverter LVS reference
+.subckt sky130_inv A Y VPWR VGND
+XP Y A VPWR VPWR sky130_fd_pr__pfet_01v8 W=0.37 L=0.23
+XN Y A VGND VGND sky130_fd_pr__nfet_01v8 W=0.35 L=0.23
+.ends sky130_inv
