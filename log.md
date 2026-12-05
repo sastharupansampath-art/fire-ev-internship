@@ -40,6 +40,12 @@
 | 26-11-2026 | Thursday | Worked on CMOS inverter physical layout concepts, PMOS and NMOS placement, interconnections and Design Rule Checking (DRC). | Understood CMOS inverter layout structure and the importance of checking physical design rule violations. | |
 | 27-11-2026 | Friday | Worked on parasitic extraction (PEX), extracted SPICE netlist inspection and Layout Versus Schematic (LVS) verification. Explored transistor model references and netlist compatibility. | Understood parasitic components and the importance of verifying extracted layouts against schematic-level circuits. | |
 | 28-11-2026 | Saturday | Worked on post-layout simulation preparation using NGSPICE. Investigated SKY130 transistor model references, restored backup netlists and troubleshot simulation errors. | Improved understanding of SPICE netlist debugging, technology model integration and post-layout simulation workflow. | |
+| 30-11-2026 | Monday | Studied Verilog HDL fundamentals, including modules, ports, wires, registers, assign and always blocks. Developed the basic RTL structure for a 4-bit counter and over-voltage comparator. | Understood how digital hardware functionality is represented using synthesizable Verilog code. | |
+| 01-12-2026 | Tuesday | Implemented a synchronous 4-bit binary counter with reset. Simulated the design using Icarus Verilog and generated its VCD waveform. | Understood clock-driven sequential logic, reset operation and counter rollover from 15 to 0. | |
+| 02-12-2026 | Wednesday | Developed a cell over-voltage comparator with a self-checking testbench. Verified below-threshold, equal-threshold and above-threshold scenarios. | Understood digital comparison logic and testbench-based RTL verification. | |
+| 03-12-2026 | Thursday | Synthesized the over-voltage comparator using Yosys 0.33. Generated the Verilog netlist and examined synthesis statistics and netlist-check results. | Learned how RTL is converted into a generic logic-cell netlist. | |
+| 04-12-2026 | Friday | Prepared an OpenLane 2.3.10 configuration targeting SKY130A. Studied floorplanning, placement, clock-tree synthesis, routing and static timing analysis. | Understood the major stages involved in converting RTL into a physical chip layout. | |
+| 05-12-2026 | Saturday | Inspected counter and over-voltage waveforms in GTKWave. Completed the OpenLane physical-design flow for the counter and reviewed GDSII, timing, antenna, DRC and LVS reports. | Gained practical experience in RTL simulation, synthesis and physical-design verification. | |
 
 
 
