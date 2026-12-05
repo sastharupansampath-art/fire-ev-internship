@@ -1,0 +1,32 @@
+Week 7 over-voltage detector synthesis report
+==============================================
+
+Status: PASS
+Tool: Yosys 0.33 (git sha1 2584903a060)
+Top module: overvoltage
+RTL input: week7/rtl/overvoltage.v
+Command:
+  yosys -p 'read_verilog week7/rtl/overvoltage.v; hierarchy -top overvoltage; synth -top overvoltage; stat; write_verilog week7/synthesis/overvoltage_netlist.v'
+
+Synthesis statistics (generic Yosys gate mapping, no target cell library):
+  Wires: 35 (49 wire bits)
+  Public wires: 3 (17 public wire bits)
+  Memories: 0
+  Processes: 0
+  Total cells: 33
+  $_ANDNOT_: 19
+  $_ORNOT_: 6
+  $_OR_: 1
+  $_XNOR_: 3
+  $_XOR_: 4
+
+Netlist: week7/synthesis/overvoltage_netlist.v (2,364 bytes; non-empty)
+Synthesis log: week7/synthesis/yosys_synthesis.log
+
+Netlist verification:
+  Yosys read_verilog + hierarchy -check + check: PASS, 0 problems.
+  Icarus Verilog compile: PASS.
+  Exhaustive simulation: PASS for all 65,536 pairs of 8-bit measured and
+  threshold inputs; output matched the strict measured_code > threshold_code
+  comparison for every pair.
+  Verification log: week7/synthesis/netlist_check.log

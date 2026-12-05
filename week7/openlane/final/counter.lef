@@ -1,0 +1,100 @@
+VERSION 5.7 ;
+  NOWIREEXTENSIONATPIN ON ;
+  DIVIDERCHAR "/" ;
+  BUSBITCHARS "[]" ;
+MACRO counter
+  CLASS BLOCK ;
+  FOREIGN counter ;
+  ORIGIN 0.000 0.000 ;
+  SIZE 36.450 BY 47.170 ;
+  PIN VGND
+    DIRECTION INOUT ;
+    USE GROUND ;
+    PORT
+      LAYER met4 ;
+        RECT 24.340 10.640 25.940 35.600 ;
+    END
+  END VGND
+  PIN VPWR
+    DIRECTION INOUT ;
+    USE POWER ;
+    PORT
+      LAYER met4 ;
+        RECT 21.040 10.640 22.640 35.600 ;
+    END
+  END VPWR
+  PIN clk
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    ANTENNAGATEAREA 0.852000 ;
+    PORT
+      LAYER met3 ;
+        RECT 32.450 23.160 36.450 23.760 ;
+    END
+  END clk
+  PIN count[0]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    ANTENNADIFFAREA 0.891000 ;
+    PORT
+      LAYER met2 ;
+        RECT 30.910 43.170 31.190 47.170 ;
+    END
+  END count[0]
+  PIN count[1]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    ANTENNADIFFAREA 0.891000 ;
+    PORT
+      LAYER met2 ;
+        RECT 22.170 43.170 22.450 47.170 ;
+    END
+  END count[1]
+  PIN count[2]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    ANTENNADIFFAREA 0.891000 ;
+    PORT
+      LAYER met2 ;
+        RECT 13.430 43.170 13.710 47.170 ;
+    END
+  END count[2]
+  PIN count[3]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    ANTENNADIFFAREA 0.891000 ;
+    PORT
+      LAYER met2 ;
+        RECT 4.690 43.170 4.970 47.170 ;
+    END
+  END count[3]
+  PIN reset
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    ANTENNAGATEAREA 0.196500 ;
+    PORT
+      LAYER met3 ;
+        RECT 0.000 23.160 4.000 23.760 ;
+    END
+  END reset
+  OBS
+      LAYER nwell ;
+        RECT 5.330 10.795 31.010 35.550 ;
+      LAYER li1 ;
+        RECT 5.520 10.795 30.820 35.445 ;
+      LAYER met1 ;
+        RECT 4.210 10.640 30.820 35.600 ;
+      LAYER met2 ;
+        RECT 4.230 42.890 4.410 43.930 ;
+        RECT 5.250 42.890 13.150 43.930 ;
+        RECT 13.990 42.890 21.890 43.930 ;
+        RECT 22.730 42.890 30.630 43.930 ;
+        RECT 4.230 10.695 30.910 42.890 ;
+      LAYER met3 ;
+        RECT 3.990 24.160 32.450 35.525 ;
+        RECT 4.400 22.760 32.050 24.160 ;
+        RECT 3.990 10.715 32.450 22.760 ;
+  END
+END counter
+END LIBRARY
+

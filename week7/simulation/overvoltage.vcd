@@ -1,0 +1,58 @@
+$date
+	Sat Dec  5 18:14:42 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module tb_overvoltage $end
+$var wire 1 ! over_voltage $end
+$var reg 8 " measured_code [7:0] $end
+$var reg 8 # threshold_code [7:0] $end
+$var integer 32 $ failures [31:0] $end
+$scope module dut $end
+$var wire 8 % measured_code [7:0] $end
+$var wire 8 & threshold_code [7:0] $end
+$var wire 1 ! over_voltage $end
+$var parameter 32 ' WIDTH $end
+$upscope $end
+$scope task check_case $end
+$var reg 320 ( case_name [319:0] $end
+$var reg 1 ) expected $end
+$var reg 8 * measured [7:0] $end
+$var reg 8 + threshold [7:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+b1000 '
+$end
+#0
+$dumpvars
+b1100100 +
+b1011010 *
+0)
+b11000100110010101101100011011110111011100100000011101000110100001110010011001010111001101101000011011110110110001100100 (
+b1100100 &
+b1011010 %
+b0 $
+b1100100 #
+b1011010 "
+0!
+$end
+#1000
+b1100100 "
+b1100100 %
+b1100100 *
+b11001010111000101110101011000010110110000100000011101000110111100100000011101000110100001110010011001010111001101101000011011110110110001100100 (
+#2000
+1!
+b1101110 "
+b1101110 %
+1)
+b1101110 *
+b11000010110001001101111011101100110010100100000011101000110100001110010011001010111001101101000011011110110110001100100 (
+#3000
