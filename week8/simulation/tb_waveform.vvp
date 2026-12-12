@@ -1,0 +1,98 @@
+#! /usr/bin/vvp
+:ivl_version "12.0 (stable)";
+:ivl_delay_selection "TYPICAL";
+:vpi_time_precision - 12;
+:vpi_module "/usr/lib/x86_64-linux-gnu/ivl/system.vpi";
+:vpi_module "/usr/lib/x86_64-linux-gnu/ivl/vhdl_sys.vpi";
+:vpi_module "/usr/lib/x86_64-linux-gnu/ivl/vhdl_textio.vpi";
+:vpi_module "/usr/lib/x86_64-linux-gnu/ivl/v2005_math.vpi";
+:vpi_module "/usr/lib/x86_64-linux-gnu/ivl/va_math.vpi";
+:vpi_module "/usr/lib/x86_64-linux-gnu/ivl/v2009.vpi";
+S_0x57a7091d60b0 .scope package, "$unit" "$unit" 2 1;
+ .timescale 0 0;
+S_0x57a7091d6240 .scope module, "tb_waveform" "tb_waveform" 3 2;
+ .timescale -9 -12;
+v0x57a7091edde0_0 .net "fault", 0 0, L_0x57a7091ef0a0;  1 drivers
+v0x57a7091edea0_0 .var "measured_code", 7 0;
+v0x57a7091edf40_0 .net "normal_operation", 0 0, L_0x57a7091eef20;  1 drivers
+v0x57a7091ee040_0 .var "ov_threshold", 7 0;
+v0x57a7091ee110_0 .net "over_voltage", 0 0, L_0x57a7091eea10;  1 drivers
+v0x57a7091ee1b0_0 .net "threshold_invalid", 0 0, L_0x57a7091ee420;  1 drivers
+v0x57a7091ee280_0 .net "under_voltage", 0 0, L_0x57a7091ee740;  1 drivers
+v0x57a7091ee350_0 .var "uv_threshold", 7 0;
+S_0x57a70919a490 .scope module, "dut" "bms_cell_protection" 3 5, 4 3 0, S_0x57a7091d6240;
+ .timescale 0 0;
+    .port_info 0 /INPUT 8 "measured_code";
+    .port_info 1 /INPUT 8 "uv_threshold";
+    .port_info 2 /INPUT 8 "ov_threshold";
+    .port_info 3 /OUTPUT 1 "under_voltage";
+    .port_info 4 /OUTPUT 1 "over_voltage";
+    .port_info 5 /OUTPUT 1 "normal_operation";
+    .port_info 6 /OUTPUT 1 "fault";
+    .port_info 7 /OUTPUT 1 "threshold_invalid";
+P_0x57a70919a620 .param/l "WIDTH" 0 4 4, +C4<00000000000000000000000000001000>;
+L_0x57a7091ee740 .functor AND 1, L_0x57a7091ee5b0, L_0x57a7091ee650, C4<1>, C4<1>;
+L_0x57a7091eea10 .functor AND 1, L_0x57a7091ee8a0, L_0x57a7091ee970, C4<1>, C4<1>;
+L_0x57a7091eed30 .functor AND 1, L_0x57a7091eeb20, L_0x57a7091eec00, C4<1>, C4<1>;
+L_0x57a7091eef20 .functor AND 1, L_0x57a7091eed30, L_0x57a7091eeda0, C4<1>, C4<1>;
+L_0x57a7091ef030 .functor OR 1, L_0x57a7091ee740, L_0x57a7091eea10, C4<0>, C4<0>;
+L_0x57a7091ef0a0 .functor OR 1, L_0x57a7091ef030, L_0x57a7091ee420, C4<0>, C4<0>;
+v0x57a7091d6aa0_0 .net *"_ivl_10", 0 0, L_0x57a7091ee970;  1 drivers
+v0x57a7091ed050_0 .net *"_ivl_15", 0 0, L_0x57a7091eeb20;  1 drivers
+v0x57a7091ed110_0 .net *"_ivl_16", 0 0, L_0x57a7091eec00;  1 drivers
+v0x57a7091ed1b0_0 .net *"_ivl_19", 0 0, L_0x57a7091eed30;  1 drivers
+v0x57a7091ed270_0 .net *"_ivl_20", 0 0, L_0x57a7091eeda0;  1 drivers
+v0x57a7091ed380_0 .net *"_ivl_25", 0 0, L_0x57a7091ef030;  1 drivers
+v0x57a7091ed440_0 .net *"_ivl_3", 0 0, L_0x57a7091ee5b0;  1 drivers
+v0x57a7091ed500_0 .net *"_ivl_4", 0 0, L_0x57a7091ee650;  1 drivers
+v0x57a7091ed5c0_0 .net *"_ivl_9", 0 0, L_0x57a7091ee8a0;  1 drivers
+v0x57a7091ed680_0 .net "fault", 0 0, L_0x57a7091ef0a0;  alias, 1 drivers
+v0x57a7091ed740_0 .net "measured_code", 7 0, v0x57a7091edea0_0;  1 drivers
+v0x57a7091ed820_0 .net "normal_operation", 0 0, L_0x57a7091eef20;  alias, 1 drivers
+v0x57a7091ed8e0_0 .net "ov_threshold", 7 0, v0x57a7091ee040_0;  1 drivers
+v0x57a7091ed9c0_0 .net "over_voltage", 0 0, L_0x57a7091eea10;  alias, 1 drivers
+v0x57a7091eda80_0 .net "threshold_invalid", 0 0, L_0x57a7091ee420;  alias, 1 drivers
+v0x57a7091edb40_0 .net "under_voltage", 0 0, L_0x57a7091ee740;  alias, 1 drivers
+v0x57a7091edc00_0 .net "uv_threshold", 7 0, v0x57a7091ee350_0;  1 drivers
+L_0x57a7091ee420 .cmp/gt 8, v0x57a7091ee350_0, v0x57a7091ee040_0;
+L_0x57a7091ee5b0 .reduce/nor L_0x57a7091ee420;
+L_0x57a7091ee650 .cmp/gt 8, v0x57a7091ee350_0, v0x57a7091edea0_0;
+L_0x57a7091ee8a0 .reduce/nor L_0x57a7091ee420;
+L_0x57a7091ee970 .cmp/gt 8, v0x57a7091edea0_0, v0x57a7091ee040_0;
+L_0x57a7091eeb20 .reduce/nor L_0x57a7091ee420;
+L_0x57a7091eec00 .cmp/ge 8, v0x57a7091edea0_0, v0x57a7091ee350_0;
+L_0x57a7091eeda0 .cmp/ge 8, v0x57a7091ee040_0, v0x57a7091edea0_0;
+    .scope S_0x57a7091d6240;
+T_0 ;
+    %vpi_call/w 3 7 "$dumpfile", "simulation/protection_states.vcd" {0 0 0};
+    %vpi_call/w 3 7 "$dumpvars", 32'sb00000000000000000000000000000000, S_0x57a7091d6240 {0 0 0};
+    %pushi/vec4 50, 0, 8;
+    %store/vec4 v0x57a7091ee350_0, 0, 8;
+    %pushi/vec4 200, 0, 8;
+    %store/vec4 v0x57a7091ee040_0, 0, 8;
+    %pushi/vec4 25, 0, 8;
+    %store/vec4 v0x57a7091edea0_0, 0, 8;
+    %delay 10000, 0;
+    %pushi/vec4 125, 0, 8;
+    %store/vec4 v0x57a7091edea0_0, 0, 8;
+    %delay 10000, 0;
+    %pushi/vec4 220, 0, 8;
+    %store/vec4 v0x57a7091edea0_0, 0, 8;
+    %delay 10000, 0;
+    %pushi/vec4 210, 0, 8;
+    %store/vec4 v0x57a7091ee350_0, 0, 8;
+    %pushi/vec4 200, 0, 8;
+    %store/vec4 v0x57a7091ee040_0, 0, 8;
+    %pushi/vec4 125, 0, 8;
+    %store/vec4 v0x57a7091edea0_0, 0, 8;
+    %delay 10000, 0;
+    %vpi_call/w 3 13 "$finish" {0 0 0};
+    %end;
+    .thread T_0;
+# The file index is used to find the file name in the following table.
+:file_names 5;
+    "N/A";
+    "<interactive>";
+    "-";
+    "testbench/tb_waveform.v";
+    "rtl/bms_cell_protection.v";

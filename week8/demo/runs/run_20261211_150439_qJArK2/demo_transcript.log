@@ -1,0 +1,14 @@
+VCD info: dumpfile simulation/bms_cell_protection.vcd opened for output.
+PASS: below UV threshold
+PASS: equal to UV threshold
+PASS: inside normal range
+PASS: equal to OV threshold
+PASS: above OV threshold
+PASS: equal thresholds, input equal
+PASS: equal thresholds, input below
+PASS: equal thresholds, input above
+PASS: invalid thresholds
+PASS: minimum code
+PASS: maximum code
+SUMMARY: passed=587 failed=0
+OVERALL RESULT: PASS

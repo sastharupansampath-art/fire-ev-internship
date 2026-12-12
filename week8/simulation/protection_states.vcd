@@ -1,0 +1,69 @@
+$date
+	Fri Dec 11 14:36:54 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module tb_waveform $end
+$var wire 1 ! under_voltage $end
+$var wire 1 " threshold_invalid $end
+$var wire 1 # over_voltage $end
+$var wire 1 $ normal_operation $end
+$var wire 1 % fault $end
+$var reg 8 & measured_code [7:0] $end
+$var reg 8 ' ov_threshold [7:0] $end
+$var reg 8 ( uv_threshold [7:0] $end
+$scope module dut $end
+$var wire 1 % fault $end
+$var wire 8 ) measured_code [7:0] $end
+$var wire 1 $ normal_operation $end
+$var wire 8 * ov_threshold [7:0] $end
+$var wire 1 # over_voltage $end
+$var wire 1 ! under_voltage $end
+$var wire 8 + uv_threshold [7:0] $end
+$var wire 1 " threshold_invalid $end
+$var parameter 32 , WIDTH $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+b1000 ,
+$end
+#0
+$dumpvars
+b110010 +
+b11001000 *
+b11001 )
+b110010 (
+b11001000 '
+b11001 &
+1%
+0$
+0#
+0"
+1!
+$end
+#10000
+0%
+1$
+0!
+b1111101 &
+b1111101 )
+#20000
+1%
+1#
+0$
+b11011100 &
+b11011100 )
+#30000
+0#
+b1111101 &
+b1111101 )
+1"
+b11010010 (
+b11010010 +
+#40000

@@ -1,0 +1,4 @@
+warning: Some design elements have no explicit time unit and/or
+       : time precision. This may cause confusing timing results.
+       : Affected design elements are:
+       :   -- module bms_cell_protection declared here: /home/sastha-rupan-s/fire-ev-internship/week8/rtl/bms_cell_protection.v:3

@@ -1,0 +1,2 @@
+VCD info: dumpfile simulation/protection_states.vcd opened for output.
+testbench/tb_waveform.v:13: $finish called at 40000 (1ps)
